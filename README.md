@@ -10,7 +10,7 @@ Limits shows how much of your weekly and 5-hour Claude limits you have used and 
 1/7 of the weekly limit, and the color tells how much of today's share is gone: blue means you are behind the plan,
 green is fine, red means today's share is spent.
 
-- a gauge in the menu bar and a small widget you can drag anywhere, in four sizes
+- a gauge in the menu bar and a thin strip you can drag anywhere, even onto the menu bar; hover for details, click to turn it into a block
 - 17 languages; any other one is translated by your own Claude Code
 - signed and checked by Apple, updates in one click
 
@@ -29,7 +29,7 @@ Limits показывает, сколько недельного и 5-часов
 открывается 1/7 недельного лимита, а цвет говорит, сколько от сегодняшней доли потрачено: синий — вы отстаёте от
 плана, зелёный — всё в порядке, красный — сегодняшняя доля закончилась.
 
-- шкала в верхней панели и небольшое окошко, которое можно перетащить куда угодно, четыре размера
+- шкала в верхней панели и тонкая полоска, которую можно перетащить куда угодно, даже на верхнюю панель; наведите указатель, чтобы увидеть подробности, щёлкните, чтобы превратить её в блок
 - 17 языков, любой другой переведёт ваш Claude Code
 - подпись и проверка Apple, обновление одной кнопкой
 

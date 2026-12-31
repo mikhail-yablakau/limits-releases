@@ -11,7 +11,8 @@ Limits shows how much of your weekly and 5-hour Claude limits you have used and 
 green is fine, red means today's share is spent, black means you are eating into tomorrow. The number on the scale
 counts down today's share from 100 to 0.
 
-- a gauge in the menu bar and a thin strip you can drag anywhere, even onto the menu bar; hover for details, click to turn it into a block, pull its edge to change the width
+- three views, click to switch: a thin strip, a block with all the details, or just a gauge in the menu bar
+- drag the strip anywhere, even onto the menu bar, pull its edge to change the width, hover for details
 - 17 languages; any other one is translated by your own Claude Code
 - signed and checked by Apple, updates in one click
 
@@ -34,7 +35,8 @@ Limits показывает, сколько недельного и 5-часов
 плана, зелёный — всё в порядке, красный — сегодняшняя доля закончилась, чёрный — вы тратите завтрашнюю. Число на шкале
 показывает остаток дневной доли: от 100 до 0.
 
-- шкала в верхней панели и тонкая полоска, которую можно перетащить куда угодно, даже на верхнюю панель; наведите указатель, чтобы увидеть подробности, щёлкните, чтобы превратить её в блок, потяните за край, чтобы изменить ширину
+- три вида, щелчок переключает их: тонкая полоска, блок с подробностями или только спидометр в верхней панели
+- полоску можно перетащить куда угодно, даже на верхнюю панель, и растянуть за край; наведите указатель, чтобы увидеть подробности
 - 17 языков, любой другой переведёт ваш Claude Code
 - подпись и проверка Apple, обновление одной кнопкой
 

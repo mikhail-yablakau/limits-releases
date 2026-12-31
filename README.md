@@ -11,7 +11,7 @@ Limits shows how much of your weekly and 5-hour Claude limits you have used and 
 green is fine, red means today's share is spent, black means you are eating into tomorrow. The number on the scale
 counts down today's share from 100 to 0.
 
-- a gauge in the menu bar and a thin strip you can drag anywhere, even onto the menu bar; hover for details, click to turn it into a block
+- a gauge in the menu bar and a thin strip you can drag anywhere, even onto the menu bar; hover for details, click to turn it into a block, pull its edge to change the width
 - 17 languages; any other one is translated by your own Claude Code
 - signed and checked by Apple, updates in one click
 
@@ -19,7 +19,7 @@ counts down today's share from 100 to 0.
 
 **To install,** open `Limits.dmg` and double-click the icon.
 
-**To remove,** quit the app, move it to the Trash and delete the folder `~/Library/Application Support/ClaudeLimits`.
+**To remove,** turn off the terminal source in the menu if you turned it on, quit the app, move it to the Trash and delete the folder `~/Library/Application Support/ClaudeLimits`.
 
 **Privacy.** Limits asks the Claude Code on your Mac for the numbers and never reads your sign-in data. The app itself
 connects only to GitHub, to look for new versions. The log stays on your Mac.
@@ -34,7 +34,7 @@ Limits показывает, сколько недельного и 5-часов
 плана, зелёный — всё в порядке, красный — сегодняшняя доля закончилась, чёрный — вы тратите завтрашнюю. Число на шкале
 показывает остаток дневной доли: от 100 до 0.
 
-- шкала в верхней панели и тонкая полоска, которую можно перетащить куда угодно, даже на верхнюю панель; наведите указатель, чтобы увидеть подробности, щёлкните, чтобы превратить её в блок
+- шкала в верхней панели и тонкая полоска, которую можно перетащить куда угодно, даже на верхнюю панель; наведите указатель, чтобы увидеть подробности, щёлкните, чтобы превратить её в блок, потяните за край, чтобы изменить ширину
 - 17 языков, любой другой переведёт ваш Claude Code
 - подпись и проверка Apple, обновление одной кнопкой
 
@@ -42,7 +42,7 @@ Limits показывает, сколько недельного и 5-часов
 
 **Установка:** откройте `Limits.dmg` и дважды щёлкните по значку.
 
-**Удаление:** закройте программу, перенесите её в Корзину и удалите папку `~/Library/Application Support/ClaudeLimits`.
+**Удаление:** если включали в меню источник «Строка состояния Claude Code», выключите его, закройте программу, перенесите её в Корзину и удалите папку `~/Library/Application Support/ClaudeLimits`.
 
 **Данные.** Limits спрашивает цифры у Claude Code на вашем Mac и не читает данные входа. Сама программа обращается только
 к GitHub за новыми версиями. Журнал остаётся на вашем Mac.
